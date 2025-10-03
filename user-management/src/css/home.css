@@ -1,0 +1,28 @@
+.karta {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  border-color: black;
+  background-color: #ffffff;
+  transition: transform 0.2s ease;
+  column-gap: 10px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.karta:hover {
+  transform: translateY(-5px);
+}
+
+.karta .card-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.karta .card-text {
+  flex-grow: 1;
+}
